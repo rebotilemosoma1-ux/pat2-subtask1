@@ -1,1 +1,6 @@
 # pat2-subtask1
+
+Brief Overview of Morse CodeMorse code     is a communication system that uses dots (short signals) and dashes (long signals) to represent letters, numbers, and symbols. It is used to send messages over long distances using sound, light, or electrical signals.                         
+ Historical Context of Morse Code                                                 Morse code was created in the 1830s–1840s by Samuel Morse and Alfred Vail. It was developed to work with the telegraph system, which allowed people to send messages quickly over long distances. At that time, there were no telephones or internet, so Morse code was one of the fastest ways to communicate.                   
+Explanation of How Morse Code Works      Morse code works by using two types of signals:                                Dot (.) → short signal.                 Dash (-)  long signals 
+Letters are separated by short pauses, and words are separated by longer pauses. Messages can be sent using sound (beeps), light.                                                                            References https://en.wikipedia.org/wiki/Morse_code⁠�https://www.britannica.com/technology/Morse-Code⁠�
